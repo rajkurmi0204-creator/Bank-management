@@ -1,5 +1,3 @@
-# appka streamlit code
-
 import streamlit as st
 import management as bank
 

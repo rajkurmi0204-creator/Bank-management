@@ -108,8 +108,10 @@ class bank:
          pin = int(input("tell your pin:-")) 
          user = [i for i in bank.data if i ["pin"]== pin and i["accountno."] == acc_no]  
 
-         if user == False:
-              print("invalid number or pin ")  
+         if not user:
+          print("invalid number or pin ") 
+          return 
+         
          else:
               newdata = {
                    "name" : input("entre to skip or type your new name : "),
@@ -140,8 +142,9 @@ class bank:
          pin = int(input("tell your pin:-")) 
          user = [i for i in bank.data if i ["pin"]== pin and i["accountno."] == acc_no] 
 
-         if user == False:
+         if not user:
               print("invalid number or pin ")
+              return
 
          else:
               print("are you sure press y/n")
@@ -154,19 +157,7 @@ class bank:
               else:
                    print("okk")          
               
-
-
-
-                   
-                                  
-
-
-
-
-
-
-
-
+              
 bank = bank()
 
 print("press 1 for creating an account")
