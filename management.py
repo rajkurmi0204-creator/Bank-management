@@ -188,7 +188,4 @@ if check == 5:
 
 if check == 6:
      bank.delete_user()             
- 
-
-
 
